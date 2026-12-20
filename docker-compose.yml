@@ -1,0 +1,34 @@
+services:
+  db:
+    image: mysql:8.4
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: synonyms_db
+      MYSQL_USER: dbadmin
+      MYSQL_PASSWORD: unix1234
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-prootpass"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  web:
+    build: .
+    restart: always
+    ports:
+      - "8081:80"
+    environment:
+      DB_HOST: db
+      DB_USER: dbadmin
+      DB_PASS: unix1234
+      DB_NAME: synonyms_db
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  db_data:
