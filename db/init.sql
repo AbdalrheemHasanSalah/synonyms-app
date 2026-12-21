@@ -29,4 +29,6 @@ INSERT INTO synonyms (word, synonym) VALUES
 ('help', 'assist'),
 ('answer', 'reply'),
 ('buy', 'purchase'),
-('choose', 'select');
+('choose', 'select'),
+('cold', 'chilly'), 
+('hot', 'warm');
