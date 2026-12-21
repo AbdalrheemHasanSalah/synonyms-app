@@ -1,1 +1,1 @@
-Project: Synonyms Finder
+Project: Synonyms App - An-Najah
