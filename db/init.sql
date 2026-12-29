@@ -31,4 +31,5 @@ INSERT INTO synonyms (word, synonym) VALUES
 ('buy', 'purchase'),
 ('choose', 'select'),
 ('cold', 'chilly'), 
-('hot', 'warm');
+('hot', 'warm'),
+('cool', 'amazing');
