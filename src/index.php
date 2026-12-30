@@ -40,7 +40,8 @@ if ($searched) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Synonyms Finder</title>
+
+    <title>Synonyms </title>
     <style>
         body   { font-family: Arial, sans-serif; background: #f2f4f8; margin: 0; }
         .box   { max-width: 480px; margin: 80px auto; background: #fff; padding: 30px;
